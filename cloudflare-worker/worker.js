@@ -21,8 +21,9 @@ const GROUP_1_TARGET = 'https://hotnews.daily24.blog';
 
 const DOMAIN_GROUPS = {
   // Nhóm 1
-  'https://newstk.cfx.bz': ['newspaperusa24h.com','todaynow24h.com'],
-  'https://trendlnk.com': ['toptrendlnk.com'],
+  //'https://newstk.cfx.bz': ['newspaperusa24h.com','todaynow24h.com'],
+  'https://newsustk.cafex.biz': ['newspaperusa24h.com','todaynow24h.com'],
+  
   
 
   // Nhóm 2
